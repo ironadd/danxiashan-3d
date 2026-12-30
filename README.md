@@ -1,8 +1,13 @@
-# 丹霞山 · 锦江与长老峰
+# 丹霞山 · 锦江与长老峰 ｜ Mount Danxia
 
-[在线游览](https://ironadd.github.io/danxiashan-3d/) · [从船上出发](https://ironadd.github.io/danxiashan-3d/#piers/walk/1/0) · [下载 Blender 工程与 GLB](https://github.com/ironadd/danxiashan-3d/releases/latest/download/danxiashan-3d-models.zip)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/danxiashan-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/danxiashan-3d/releases/latest/download/danxiashan-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
 
-![从长老峰方向看锦江与丹霞群峰，Blender 场景渲染](docs/preview.jpg)
+乘船穿过锦江赤壁，再从长老峰回看水路。<br>
+[Board a boat on the Jin River](https://ironadd.github.io/danxiashan-3d/#piers/walk/1/0) for a view of red cliffs from the water. Climb to the ridge and trace the same bends from above.
+
+[![从长老峰方向看锦江与丹霞群峰，Blender 场景渲染](docs/preview.jpg)](https://ironadd.github.io/danxiashan-3d/)
+
+[从船上出发](https://ironadd.github.io/danxiashan-3d/#piers/walk/1/0)
 
 在桥下看锦江两岸的赤壁，再上山寻找刚刚驶过的河湾。另一侧的阳元山上，沿着云崖栈道可以登上嘉遁亭，穿过细美寨，走到九九天梯。
 
@@ -50,3 +55,21 @@ blender -b --factory-startup -P tools/blender_scene.py -- --glb exports/danxiash
 - [锦江河谷](https://commons.wikimedia.org/wiki/File:View_of_Mt_Danxia_%28China_2021%29.jpg)、[阳元石](https://commons.wikimedia.org/wiki/File:Mount_Danxia_Yangyuan_Stone.jpg)、[俯瞰丹崖](https://commons.wikimedia.org/wiki/File:丹霞山_04.jpg)及[桥面与灯柱](https://commons.wikimedia.org/wiki/File:韶关丹霞山_-_panoramio_%281%29.jpg)仅供目视参考，照片未打包或用作贴图。
 - 地标位置参考 Mapcarta 的[阳元石](https://mapcarta.com/N4837011668)、[嘉遁亭](https://mapcarta.com/N2054808016)、[韶音台](https://mapcarta.com/N4836984178)、[舵石](https://mapcarta.com/N4836984180)，底图信息来自 [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。
 - 原创代码与造型按 [MIT](LICENSE) 发布。地形与包含地形的导出模型须保留 [Copernicus 数据许可和声明](public/DATA.txt)。[Three.js 声明](public/THREE-LICENSE.txt) 另附。
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/longhushan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/longhushan.webp" alt="龙虎山 · Mount Longhu"><br><strong>龙虎山</strong><br><sub>Mount Longhu</sub></a><br><a href="https://github.com/ironadd/longhushan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/wuyishan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/wuyishan.webp" alt="武夷山 · Wuyi Mountains"><br><strong>武夷山</strong><br><sub>Wuyi Mountains</sub></a><br><a href="https://github.com/ironadd/wuyishan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/zhangye-danxia-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/zhangye-danxia.webp" alt="张掖七彩丹霞 · Zhangye Rainbow Mountains"><br><strong>张掖七彩丹霞</strong><br><sub>Zhangye Rainbow Mountains</sub></a><br><a href="https://github.com/ironadd/zhangye-danxia-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
